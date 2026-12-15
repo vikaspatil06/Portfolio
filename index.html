@@ -1,47 +1,162 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <title>Vikas Patil | Portfolio Website</title>
-    <link rel="stylesheet" href="style.css">
-   
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vikas Patil — Web Developer | Portfolio</title>
+<meta name="description" content="Vikas Patil is a B.Tech CSE student at SIT Pune (Class of 2028) and web developer building Skillzify, a free Python learning platform with 250 lessons, an AI tutor and an in-browser compiler.">
+<meta property="og:title" content="Vikas Patil — Web Developer">
+<meta property="og:description" content="B.Tech CSE @ SIT Pune '28. Building Skillzify — free Python learning platform with 250 lessons, AI tutor & compiler.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/Image2.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23e11d2e'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-    <!-- Header Section Code -->
-    <header class="header">
-        <a href="#" class="logo">Vikas <span>Patil</span></a>
-        <nav class="navbar">
-            <a href="#home" class="active">Home</a>
-            <a href="#about">About</a>
-            <a href="#services">Services</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
-    <!-- Home Section Code -->
+<header class="header">
+  <a href="#home" class="logo">Vikas <span>Patil</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#journey">Journey</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-    <section class="home" id="home">
-    	<div class="home-content">
-    		<h3>Hi, Myself</h3>
-    		<h1>Vikas Patil</h1>
-            <h3>And I am a <span cla="multiple-text">Web Developer</span></h3>
-            <p>A passionate <b><span>Full Stack Developer</span></b> with a knack for building dynamic, high-performance web applications. With expertise in both front-end and back-end technologies, I bring a holistic approach to solving complex problems. My portfolio showcases a range of projects that highlight my skills in modern frameworks, databases, and cloud services. I thrive in collaborative environments and am always eager to tackle new challenges. Welcome to my digital playground!</p>
-            <div class="social-media">
-                <a href="https://www.facebook.com/yourprofile"><i class='bx bxl-facebook'></i></a>
-                <a href="https://www.instagram.com/_vikass.patil_?igsh=MW84MWI5c3ZpODQwYw=="><i class='bx bxl-instagram'></i></a>
-                <a href="https://www.linkedin.com/in/vikas-patil-2739512ab"><i class='bx bxl-linkedin'></i></a>
-                <a href="https://github.com/vikaspatil06"><i class='bx bxl-github'></i></a>
-            </div>
+<main>
+<section class="home" id="home">
+  <div class="home-content">
+    <p class="eyebrow">Hi, myself</p>
+    <h1>Vikas Patil</h1>
+    <h2>And I am a <span class="accent">Web Developer</span></h2>
+    <p class="lead">B.Tech Computer Science student at <strong>Symbiosis Institute of Technology, Pune</strong> (Class of 2028). I build practical web software people can actually use — right now that is <strong>Skillzify</strong>, a free Python learning platform with 250 lessons, an AI tutor and an in-browser compiler.</p>
+    <div class="cta-row">
+      <a class="btn" href="#projects">View my work</a>
+      <a class="btn btn-ghost" href="mailto:patil.vikas6306@gmail.com">Hire me</a>
+    </div>
+    <div class="social-media" aria-label="Social links">
+      <a href="https://github.com/vikaspatil06" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/vikas-patil-2739512ab" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.instagram.com/vikaseditzz21" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://x.com/VikasPatil06" target="_blank" rel="noopener">X</a>
+    </div>
+  </div>
+  <div class="home-img">
+    <img src="assets/Image2.jpg" alt="Portrait of Vikas Patil" width="889" height="900">
+    <div class="img-badge">Pune, India · SIT '28</div>
+  </div>
+</section>
 
-            <a href="a" class="btn">Hire Me</a>
-    	</div>
-        <div class="home-img">
-            <img src="assets/Image2.jpg" alt="Profile Image">
-        </div>
+<section id="about">
+  <h2 class="section-title reveal">About <span>me</span></h2>
+  <div class="about-grid">
+    <div class="card reveal">
+      <h3>What I do</h3>
+      <p>I design and build responsive websites and learning tools with HTML, CSS and JavaScript, backed by Python. My work focuses on clean interfaces, real functionality and shipping things end to end — from the first layout to deployment.</p>
+      <p>Before my B.Tech, I completed a Diploma in Computer Technology and worked as a Web Developer Intern at Infeanet Digital Solutions, Pune, where our team placed Runner-Up in the internship group project competition.</p>
+    </div>
+    <div class="card reveal">
+      <h3>Quick facts</h3>
+      <ul class="facts">
+        <li><strong>Studying:</strong> B.Tech CSE, SIT Pune — graduating 2028</li>
+        <li><strong>Building:</strong> Skillzify (skillzify.me)</li>
+        <li><strong>Published:</strong> Research paper in IJRPR, March 2025</li>
+        <li><strong>Hackathons:</strong> CodeCrafters India — Top 50 of 1,000+ teams</li>
+        <li><strong>Based in:</strong> Pune, India</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
+<section id="skills">
+  <h2 class="section-title reveal">My <span>skills</span></h2>
+  <div class="skills-grid">
+    <div class="card reveal"><h3>Languages</h3><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>Java</span><span>C</span><span>C++</span></div></div>
+    <div class="card reveal"><h3>Frameworks &amp; platforms</h3><div class="chips"><span>Bootstrap</span><span>Pyodide</span><span>Chrome Extensions API</span></div></div>
+    <div class="card reveal"><h3>Databases &amp; tools</h3><div class="chips"><span>MySQL</span><span>SQLite</span><span>Git / GitHub</span><span>VS Code</span></div></div>
+  </div>
+</section>
 
-    </section>
+<section id="projects">
+  <h2 class="section-title reveal">Featured <span>projects</span></h2>
+  <div class="projects-grid">
+    <article class="card project reveal">
+      <p class="tag">Flagship</p>
+      <h3>Skillzify — Python Learning Platform</h3>
+      <p>Free platform to learn Python by doing: 250 lessons, quizzes, coding challenges, XP and streaks, an in-browser compiler and an AI tutor that explains code and errors.</p>
+      <p class="stack">JavaScript · Python · Pyodide · AI</p>
+      <div class="project-links"><a href="https://skillzify.me" target="_blank" rel="noopener">Live site →</a><a href="https://github.com/vikaspatil06/skillzify-v2" target="_blank" rel="noopener">GitHub →</a></div>
+    </article>
+    <article class="card project reveal">
+      <p class="tag">Hackathon · Top 50</p>
+      <h3>BriefReady — CodeCrafters India</h3>
+      <p>Built with Team Skillzify for CodeCrafters India, finishing in the Top 50 of 1,000+ teams. Full results in English, Hindi and Marathi, with a mobile-ready interface.</p>
+      <p class="stack">Python · JavaScript · HTML/CSS</p>
+      <div class="project-links"><a href="https://github.com/vikaspatil06/briefready-codecrafters" target="_blank" rel="noopener">GitHub →</a></div>
+    </article>
+    <article class="card project reveal">
+      <p class="tag">Study platform</p>
+      <h3>Full Stack Development with AI — Roadmap</h3>
+      <p>A structured study site with 142 lessons across 13 modules, from HTML/CSS/JS foundations through backend, databases and AI-assisted development.</p>
+      <p class="stack">HTML · CSS · JavaScript</p>
+      <div class="project-links"><a href="https://vikaspatil06.github.io/full-stack-development-with-ai-roadmap/" target="_blank" rel="noopener">Live site →</a><a href="https://github.com/vikaspatil06/full-stack-development-with-ai-roadmap" target="_blank" rel="noopener">GitHub →</a></div>
+    </article>
+    <article class="card project reveal">
+      <p class="tag">Client-style site</p>
+      <h3>Loan Website with EMI Calculator</h3>
+      <p>Responsive loan-service website with a JavaScript EMI calculator that computes monthly instalments from amount, interest rate and tenure, plus FAQ sections.</p>
+      <p class="stack">HTML · CSS · Bootstrap · JavaScript</p>
+    </article>
+    <article class="card project reveal">
+      <p class="tag">Group project</p>
+      <h3>Beauty Products Website</h3>
+      <p>Group project e-commerce style website with sign-up, login, product catalogue and contact pages, built during my diploma.</p>
+      <p class="stack">HTML · CSS · Bootstrap · JavaScript</p>
+      <div class="project-links"><a href="https://github.com/vikaspatil06/beauty-website" target="_blank" rel="noopener">GitHub →</a></div>
+    </article>
+    <article class="card project reveal">
+      <p class="tag">This site</p>
+      <h3>Personal Portfolio</h3>
+      <p>My portfolio website — designed, built and deployed by me, and updated as my work grows. You are looking at it.</p>
+      <p class="stack">HTML · CSS · JavaScript</p>
+      <div class="project-links"><a href="https://github.com/vikaspatil06/Portfolio" target="_blank" rel="noopener">GitHub →</a></div>
+    </article>
+  </div>
+</section>
+
+<section id="journey">
+  <h2 class="section-title reveal">My <span>journey</span></h2>
+  <div class="timeline">
+    <div class="t-item reveal"><span class="t-date">2025 — 2028</span><h3>B.Tech, Computer Science &amp; Engineering</h3><p>Symbiosis Institute of Technology, Pune.</p></div>
+    <div class="t-item reveal"><span class="t-date">Mar 2025</span><h3>Research publication</h3><p>“AI-Driven Python Compiler &amp; Algorithm Flowchart Generator” — International Journal of Research Publication and Reviews (IJRPR).</p></div>
+    <div class="t-item reveal"><span class="t-date">Jun — Aug 2024</span><h3>Web Developer Intern</h3><p>Infeanet Digital Solutions and Web Media, Pune. Built responsive pages; team placed Runner-Up in the group project competition.</p></div>
+    <div class="t-item reveal"><span class="t-date">2022 — 2025</span><h3>Diploma in Computer Technology</h3><p>Sou. Venutai Chavan Polytechnic, Pune.</p></div>
+  </div>
+  <div class="card certs reveal">
+    <h3>Certificates</h3>
+    <p>Getting Started with Artificial Intelligence — IBM SkillsBuild (2025) · Python Using AI Workshop (2025) · Android Development Intern — Infeanet (2024) · Core Java — Disha (2024)</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title reveal">Get in <span>touch</span></h2>
+  <div class="card contact-card reveal">
+    <p>Open to internships, collaborations and interesting projects. The fastest way to reach me is email or LinkedIn.</p>
+    <div class="cta-row center">
+      <a class="btn" href="mailto:patil.vikas6306@gmail.com">patil.vikas6306@gmail.com</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/vikas-patil-2739512ab" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-ghost" href="https://github.com/vikaspatil06" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>© <span id="year">2026</span> Vikas Patil · Pune, India · Built with HTML, CSS &amp; JavaScript</p>
+</footer>
+<script src="script.js?v=2"></script>
 </body>
 </html>
